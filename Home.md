@@ -48,6 +48,10 @@ Each part is one display entity with its own offset, scale, rotation and billboa
 is what `/3deh move` changes; part offsets are relative to it, so moving a hologram keeps its layout
 intact.
 
+Every part is centred on its position — block parts included, even though a raw block display hangs
+off its position by a corner — and holds still until you ask it to face the player with
+`/3deh edit <name> billboard center`.
+
 A hologram always has at least one part. Removing the last one is refused — delete the hologram with
 `/3deh remove` instead.
 

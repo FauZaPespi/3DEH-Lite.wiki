@@ -16,7 +16,7 @@ Applied to newly created parts only. Changing them does not touch existing holog
 
 ```yaml
 defaults:
-  billboard: CENTER          # FIXED, VERTICAL, HORIZONTAL, CENTER
+  billboard: FIXED           # FIXED, VERTICAL, HORIZONTAL, CENTER
   view-range: 1.0
   shadow-radius: 0.0
   shadow-strength: 1.0
@@ -31,10 +31,17 @@ defaults:
 
 | Mode | Behaviour |
 |---|---|
-| `FIXED` | Never rotates. Use for parts whose orientation you set by hand |
+| `FIXED` | Never rotates. The default: a part holds the orientation you gave it |
 | `VERTICAL` | Turns around the Y axis only, staying upright |
 | `HORIZONTAL` | Turns around the horizontal axis only |
-| `CENTER` | Always faces the player fully. The usual choice for text |
+| `CENTER` | Always faces the player fully |
+
+Tracking is opt-in, and it is set per part rather than server-wide:
+
+```
+/3deh edit welcome billboard center
+/3deh part edit welcome 1 billboard center
+```
 
 `view-range` multiplies the client's entity render distance rather than setting a block distance.
 `1.0` is vanilla; `0.5` halves it; `0` makes the part invisible.
@@ -110,7 +117,7 @@ holograms:
 | `scale` | `[x, y, z]` | `[1, 1, 1]` |
 | `translation` | `[x, y, z]` | `[0, 0, 0]` |
 | `rotation` | `[yaw, pitch, roll]` in degrees | `[0, 0, 0]` |
-| `billboard` | `FIXED`/`VERTICAL`/`HORIZONTAL`/`CENTER` | `CENTER` |
+| `billboard` | `FIXED`/`VERTICAL`/`HORIZONTAL`/`CENTER` | `FIXED` |
 | `view-range` | number | `1.0` |
 | `shadow-radius` / `shadow-strength` | number | `0.0` / `1.0` |
 | `width` / `height` | number | `0.0` |

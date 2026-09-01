@@ -70,7 +70,7 @@ anyone already looking at it.
 | `scale` | `<x>` or `<x> <y> <z>` | One value scales uniformly |
 | `rotation` | `<yaw> <pitch> [roll]` | Degrees. Yaw turns around Y, pitch around X, roll around Z |
 | `translation` | `<x> <y> <z>` | Shifts the model inside the entity, before billboarding |
-| `billboard` | `fixed\|vertical\|horizontal\|center` | How the part turns to face the viewer |
+| `billboard` | `fixed\|vertical\|horizontal\|center` | How the part turns to face the viewer. `fixed` by default; `center` makes it track the player |
 | `viewrange` | `<multiplier>` | Multiplies the client render distance. `0` hides it |
 | `shadow` | `<radius> <strength>` | `0 0` removes the ground shadow |
 | `glow` | `<colour>` or `none` | Setting a colour also turns the glow outline on |
